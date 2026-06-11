@@ -1,0 +1,23 @@
+{
+  "type": "design",
+  "designSystems": [],
+  "primaryDesignSystem": null,
+  "assets": {
+    "MoneyKeeper App": {
+      "versions": [
+        {
+          "path": "index.html",
+          "createdAt": "2026-06-11T00:47:19.369Z",
+          "status": "needs-review",
+          "subtitle": "Full interactive prototype: Login, Register, Dashboard, Add/Edit transactions",
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          }
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-06-11T00:47:19.372Z",
+  "updatedAt": "2026-06-11T00:47:19.372Z"
+}

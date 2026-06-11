@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "baoyu-design": {
+      "source": "JimLiu/baoyu-design",
+      "sourceType": "github",
+      "skillPath": "skills/baoyu-design/SKILL.md",
+      "computedHash": "b8d02fba66deff4c2c9e03a3cae4edd9b98a4b4a05e63e4e40c51c549e65febc"
+    }
+  }
+}

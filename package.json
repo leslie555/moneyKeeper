@@ -1,0 +1,20 @@
+{
+  "name": "moneykeeper",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel -r dev",
+    "dev:api": "pnpm --filter @moneykeeper/api dev",
+    "dev:web": "pnpm --filter @moneykeeper/web dev",
+    "build": "pnpm -r build",
+    "lint": "biome check --write .",
+    "lint:check": "biome check .",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
+    "db:migrate": "pnpm --filter @moneykeeper/api db:migrate",
+    "db:generate": "pnpm --filter @moneykeeper/api db:generate",
+    "db:studio": "pnpm --filter @moneykeeper/api db:studio"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.2.0"
+  }
+}
