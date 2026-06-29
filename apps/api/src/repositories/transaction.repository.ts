@@ -6,7 +6,7 @@ export const transactionRepository = {
     type: string;
     amount: Prisma.Decimal;
     category: string;
-    date: string;
+    date: Date;
     note: string;
     userId: number;
   }) {
@@ -38,7 +38,7 @@ export const transactionRepository = {
       type?: string;
       amount?: Prisma.Decimal;
       category?: string;
-      date?: string;
+      date?: Date;
       note?: string;
     },
   ) {

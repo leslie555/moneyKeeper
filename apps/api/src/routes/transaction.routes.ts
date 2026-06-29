@@ -4,6 +4,7 @@ import { authMiddleware } from '../middlewares/auth.middleware';
 import { validate } from '../middlewares/validate.middleware';
 import {
   createTransactionSchema,
+  transactionQuerySchema,
   updateTransactionSchema,
 } from '../validators/transaction.validator';
 
@@ -80,7 +81,7 @@ router.post('/', validate(createTransactionSchema), transactionController.create
  *       200:
  *         description: 成功
  */
-router.get('/', transactionController.list);
+router.get('/', validate(transactionQuerySchema, 'query'), transactionController.list);
 
 /**
  * @swagger

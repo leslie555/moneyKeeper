@@ -13,7 +13,7 @@ export const transactionService = {
       type: input.type,
       amount: new Prisma.Decimal(input.amount),
       category: input.category,
-      date: input.date,
+      date: new Date(input.date),
       note: input.note || '',
       userId,
     });
@@ -45,7 +45,7 @@ export const transactionService = {
     if (input.type !== undefined) data.type = input.type;
     if (input.amount !== undefined) data.amount = new Prisma.Decimal(input.amount);
     if (input.category !== undefined) data.category = input.category;
-    if (input.date !== undefined) data.date = input.date;
+    if (input.date !== undefined) data.date = new Date(input.date);
     if (input.note !== undefined) data.note = input.note;
 
     const updated = await transactionRepository.update(id, data);
